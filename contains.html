@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo{
+            background-color: aqua;
+            padding: 20px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1 id ="heading" class="">Mahalingpur</h1>
+    <button onclick="contain()">submit</button>
+    <script>
+        function contain(){
+        let result = document.getElementById("heading");
+        if(result.classList.contains("demo")){
+            alert("Alreay colour applied")
+        }
+        else{
+            alert("No colour")
+
+        }}
+    </script>
+</body>
+</html>
